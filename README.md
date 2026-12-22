@@ -45,6 +45,9 @@ git clone --recursive https://github.com/youngju-na/GLINT.git
 cd GLINT
 ```
 
+If you cloned without `--recursive`, run `git submodule update --init --recursive`
+from the GLINT repository root to fetch the OptiX tracer.
+
 Create a separate environment for the gsplat implementation:
 
 ```bash
